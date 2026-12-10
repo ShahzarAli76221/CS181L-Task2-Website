@@ -34,5 +34,8 @@ int main() {
     cout << "Percentage: " << percentage << "%" << endl;
     cout << "Grade: " << grade << endl;
 
+    string status = (grade != 'F') ? "PASS" : "FAIL";
+    cout << "Result Status: " << status << endl;
+
     return 0;
 }
